@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-ollama
-  version: "0.63.1"
+  version: "0.64.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_ollama-${{ version }}.tar.gz
-  sha256: ee20bd1383eacebadd2bc7cbb41a70f5b30dbcdad98b3e92915313609715d640
+  sha256: 48922ca9236d658c8ec3e6602e63a8ae272ade4129d6438a9b1adc5797bb4a57
 
 build:
   number: 0
